@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1d4ed8" />
+  <title>Appbuilder.id — Sebuah Gerakan untuk UMKM Indonesia</title>
+  <meta name="description" content="Appbuilder.id adalah inisiatif digital yang lahir untuk memastikan UMKM Indonesia punya jalan yang sama untuk tumbuh, bersaing, dan didengar dunia. Aplikasi, website, toko online, hingga pendampingan menuju investor." />
+  <meta name="author" content="Appbuilder.id" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Appbuilder.id — Sebuah Gerakan untuk UMKM Indonesia" />
+  <meta property="og:description" content="Kami tidak sekadar membangun teknologi. Kami membangun keberpihakan bagi UMKM Indonesia." />
+  <meta property="og:locale" content="id_ID" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231d4ed8'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#hero" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="brand" aria-label="Appbuilder.id beranda">
+        <span class="brand__mark" aria-hidden="true">A</span>
+        <span class="brand__text">Appbuilder<span class="brand__dot">.id</span></span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="#tentang" class="nav__link">Tentang</a>
+        <a href="#keyakinan" class="nav__link">Keyakinan</a>
+        <a href="#layanan" class="nav__link">Layanan</a>
+        <a href="#talenta" class="nav__link">Talenta</a>
+        <a href="#fondasi" class="nav__link">Fondasi</a>
+        <a href="#kontak" class="nav__cta">Kenali Gerakan Kami</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="orb orb--1"></span>
+        <span class="orb orb--2"></span>
+        <span class="grid-overlay"></span>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content reveal">
+          <span class="eyebrow">Sebuah Gerakan untuk UMKM Indonesia</span>
+          <h1 class="hero__title">
+            Kami Tidak Sekadar Membangun Teknologi. Kami Membangun <span class="grad-text">Keberpihakan.</span>
+          </h1>
+          <p class="hero__subtitle">
+            Appbuilder.id lahir untuk satu alasan: memastikan UMKM Indonesia punya jalan yang
+            sama untuk tumbuh, bersaing, dan didengar dunia.
+          </p>
+          <div class="hero__actions">
+            <a href="#kontak" class="btn btn--primary">Kenali Gerakan Kami</a>
+            <a href="#layanan" class="btn btn--ghost">Lihat Apa yang Kami Kerjakan</a>
+          </div>
+          <ul class="hero__pills" aria-label="Kolaborator">
+            <li>IBX Daya Nusantara</li>
+            <li>Aegis Parabellum Group</li>
+            <li>Blackstone</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="glass-card glass-card--main">
+            <div class="glass-card__head">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--amber"></span>
+              <span class="dot dot--green"></span>
+            </div>
+            <div class="glass-card__body">
+              <div class="skeleton-line skeleton-line--lg"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line skeleton-line--sm"></div>
+              <div class="mini-grid">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="glass-card__cta">UMKM Naik Kelas</div>
+            </div>
+          </div>
+          <div class="float-badge float-badge--1">
+            <strong>100%</strong>
+            <span>Talenta Blackstone Academy</span>
+          </div>
+          <div class="float-badge float-badge--2">
+            <strong>Investor</strong>
+            <span>Dari lokal hingga Silicon Valley</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRUST / STATS BAR ===== -->
+    <section class="stats" aria-label="Ringkasan angka">
+      <div class="container stats__grid">
+        <div class="stat reveal">
+          <span class="stat__num">3</span>
+          <span class="stat__label">Entitas berkolaborasi untuk satu misi</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num">100%</span>
+          <span class="stat__label">Dikerjakan lulusan Blackstone Academy</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num">1</span>
+          <span class="stat__label">Prinsip: kualitas yang tak pernah diturunkan</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num">∞</span>
+          <span class="stat__label">Ruang tumbuh untuk UMKM Indonesia</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXECUTIVE SUMMARY / TENTANG ===== -->
+    <section class="section" id="tentang">
+      <div class="container grid-2">
+        <div class="reveal">
+          <span class="kicker">Executive Summary</span>
+          <h2 class="section__title">Sebuah inisiatif yang memilih turun dan berdiri bersama UMKM</h2>
+          <p class="lead">
+            Appbuilder.id adalah inisiatif digital yang lahir dari kolaborasi
+            <strong>IBX Daya Nusantara</strong>, <strong>Aegis Parabellum Group</strong>, dan
+            <strong>Blackstone</strong> — tiga entitas yang memilih untuk menempatkan sebagian
+            sumber dayanya bukan untuk bermain di atas, melainkan untuk turun dan berdiri
+            bersama UMKM.
+          </p>
+          <p>
+            Kami percaya bahwa akses terhadap teknologi, talenta, dan pendanaan tidak seharusnya
+            menjadi privilese segelintir pihak. Appbuilder.id hadir sebagai wujud nyata dari
+            keyakinan itu — sebuah ruang di mana UMKM dapat membangun aplikasi, website, toko
+            online, hingga menyiapkan diri bertemu investor, dengan pendampingan yang setara
+            dengan yang dinikmati korporasi besar.
+          </p>
+        </div>
+
+        <div class="reveal">
+          <ul class="feature-list">
+            <li>
+              <span class="feature-list__icon" aria-hidden="true">✓</span>
+              <div>
+                <h3>Akses yang setara</h3>
+                <p>Teknologi, talenta, dan pendanaan — bukan hanya untuk korporasi besar.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-list__icon" aria-hidden="true">✓</span>
+              <div>
+                <h3>Pendampingan penuh</h3>
+                <p>Dari membangun produk digital hingga siap bertemu investor.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-list__icon" aria-hidden="true">✓</span>
+              <div>
+                <h3>Standar korporasi</h3>
+                <p>Kualitas yang sejajar dengan yang dinikmati pemain besar.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== KEYAKINAN KAMI ===== -->
+    <section class="section section--tint" id="keyakinan">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">Keyakinan Kami</span>
+          <h2 class="section__title">Teknologi seharusnya menjadi jembatan, bukan tembok</h2>
+        </div>
+        <div class="belief-grid">
+          <article class="belief-card reveal">
+            <span class="belief-card__num">01</span>
+            <p>
+              Kami percaya UMKM bukan sekadar unit ekonomi kecil yang sedang menunggu waktu untuk
+              <em>"naik kelas"</em>. UMKM adalah tulang punggung yang selama ini kurang mendapat
+              ruang yang layak.
+            </p>
+          </article>
+          <article class="belief-card reveal">
+            <span class="belief-card__num">02</span>
+            <p>
+              Kami percaya bahwa teknologi seharusnya menjadi jembatan, bukan tembok — sesuatu yang
+              menghubungkan UMKM dengan peluang, bukan menjauhkannya.
+            </p>
+          </article>
+          <article class="belief-card reveal">
+            <span class="belief-card__num">03</span>
+            <p>
+              Gerakan untuk mendukung UMKM tidak bisa dilakukan setengah hati — harus dikerjakan
+              dengan kualitas terbaik, oleh talenta terbaik, dengan cara yang paling adil.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== APA YANG KAMI KERJAKAN / LAYANAN ===== -->
+    <section class="section" id="layanan">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">Apa yang Kami Kerjakan</span>
+          <h2 class="section__title">Wujud keberpihakan kami dalam bentuk kerja nyata</h2>
+          <p class="section__desc">
+            Semua dikerjakan dengan satu prinsip yang sama: biaya yang masuk akal untuk UMKM,
+            dengan standar kualitas yang tidak pernah kami turunkan.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3>Aplikasi &amp; Website</h3>
+            <p>
+              Membangun kehadiran digital UMKM secara utuh — bukan sekadar "punya", tapi layak
+              berdiri sejajar dengan brand besar.
+            </p>
+          </article>
+
+          <article class="service-card service-card--featured reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h2l2.4 12.3a2 2 0 0 0 2 1.7h7.7a2 2 0 0 0 2-1.6L23 6H6"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+            </div>
+            <h3>Toko Online</h3>
+            <p>
+              Mendampingi UMKM memiliki ekosistem penjualan digital yang mandiri, kuat, dan siap
+              bersaing.
+            </p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+            </div>
+            <h3>Pendampingan Menuju Investor</h3>
+            <p>
+              Menyiapkan UMKM agar tidak hanya bertahan, tapi juga layak dilirik pendanaan — dari
+              dalam negeri hingga Silicon Valley.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TALENTA KAMI ===== -->
+    <section class="section section--dark" id="talenta">
+      <div class="container grid-2 grid-2--center">
+        <div class="reveal">
+          <span class="kicker kicker--light">Talenta Kami</span>
+          <h2 class="section__title section__title--light">
+            Setiap proyek dikerjakan oleh lulusan Blackstone Academy
+          </h2>
+          <p class="lead lead--light">
+            Bukan sebagai tambahan, bukan sebagai bagian dari layanan konsultasi — tapi sebagai
+            fondasi dari siapa kami.
+          </p>
+          <p class="text--muted-light">
+            Setiap talenta dibentuk melalui proses pendidikan dan kurasi yang ketat sebelum diberi
+            kepercayaan untuk mengerjakan mimpi UMKM Indonesia. Ini adalah cara kami menjaga bahwa
+            keberpihakan kami pada UMKM tidak pernah mengorbankan kualitas.
+          </p>
+        </div>
+        <div class="reveal">
+          <div class="talent-panel">
+            <div class="talent-panel__row">
+              <span class="talent-panel__badge">Kurasi Ketat</span>
+              <span class="talent-panel__badge">Pendidikan Terstruktur</span>
+            </div>
+            <div class="talent-panel__row">
+              <span class="talent-panel__badge">Standar Kualitas</span>
+              <span class="talent-panel__badge">Kurikulum Terkurasi</span>
+            </div>
+            <div class="talent-panel__quote">
+              “Keberpihakan kami pada UMKM tidak pernah mengorbankan kualitas.”
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FONDASI KAMI ===== -->
+    <section class="section section--tint" id="fondasi">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="kicker">Fondasi Kami</span>
+          <h2 class="section__title">Kami adalah anak dari tiga entitas yang memilih jalan yang sama</h2>
+          <p class="section__desc">
+            Ketiganya memilih untuk tidak hanya berada di puncak, tapi juga hadir di akar.
+            Appbuilder.id adalah bentuk komitmen itu — sebuah gerakan, bukan sekadar produk.
+          </p>
+        </div>
+
+        <div class="foundation-grid">
+          <article class="foundation-card reveal">
+            <span class="foundation-card__mark">IBX</span>
+            <h3>IBX Daya Nusantara</h3>
+            <p>Menempatkan sumber dayanya untuk turun dan berdiri bersama UMKM.</p>
+          </article>
+          <article class="foundation-card reveal">
+            <span class="foundation-card__mark">APG</span>
+            <h3>Aegis Parabellum Group</h3>
+            <p>Memilih hadir di akar, bukan sekadar bermain di puncak.</p>
+          </article>
+          <article class="foundation-card reveal">
+            <span class="foundation-card__mark">BS</span>
+            <h3>Blackstone</h3>
+            <p>Fondasi talenta melalui Blackstone Academy yang mengerjakan setiap proyek.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PENUTUP / CTA ===== -->
+    <section class="cta-section" id="kontak">
+      <div class="container cta-card reveal">
+        <span class="eyebrow eyebrow--center">Penutup</span>
+        <h2 class="cta-card__title">
+          Kami tidak sedang menjual jasa. Kami sedang mengerjakan sebuah keyakinan.
+        </h2>
+        <p class="cta-card__text">
+          Bahwa UMKM Indonesia berhak atas kualitas, akses, dan kesempatan yang sama untuk tumbuh
+          sejauh yang mereka mampu bayangkan. Jika Anda sedang membangun sesuatu yang layak
+          diperjuangkan, kami ingin ada di sana bersama Anda.
+        </p>
+        <div class="cta-card__actions">
+          <a href="mailto:halo@appbuilder.id" class="btn btn--primary btn--lg">Mulai Percakapan</a>
+          <a href="#tentang" class="btn btn--ghost btn--lg">Pelajari Gerakan Kami</a>
+        </div>
+        <p class="cta-card__tag">Appbuilder.id — Sebuah Gerakan untuk UMKM Indonesia.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="brand brand--footer">
+          <span class="brand__mark" aria-hidden="true">A</span>
+          <span class="brand__text">Appbuilder<span class="brand__dot">.id</span></span>
+        </a>
+        <p>Sebuah gerakan untuk memastikan UMKM Indonesia punya jalan yang sama untuk tumbuh,
+          bersaing, dan didengar dunia.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigasi footer">
+        <h4>Jelajahi</h4>
+        <a href="#tentang">Tentang</a>
+        <a href="#keyakinan">Keyakinan</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#talenta">Talenta</a>
+        <a href="#fondasi">Fondasi</a>
+      </nav>
+
+      <div class="footer__col">
+        <h4>Kolaborasi</h4>
+        <span>IBX Daya Nusantara</span>
+        <span>Aegis Parabellum Group</span>
+        <span>Blackstone</span>
+      </div>
+
+      <div class="footer__col">
+        <h4>Terhubung</h4>
+        <a href="mailto:halo@appbuilder.id">halo@appbuilder.id</a>
+        <a href="#kontak">Kenali Gerakan Kami</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year"></span> Appbuilder.id. Seluruh hak cipta dilindungi.</p>
+      <p>Dibangun dengan keberpihakan untuk UMKM Indonesia.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
